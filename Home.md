@@ -17,7 +17,7 @@ The goal of this project is to provide for existing users of jBPM some migration
 All of this projects development work will be based on provided use cases. If you have use cases that we are unable to correctly process please feel free to submit!
  
 # Development
-The project code can be found in the projects directory
+The project [code can be found at github.](https://github.com/eschabell/jbpmmigration).
  
 
 # Development team
