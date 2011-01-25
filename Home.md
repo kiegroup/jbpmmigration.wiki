@@ -21,6 +21,5 @@ The project code can be found in the projects directory
  
 
 # Development team
-[https://github.com/mauricedchateau Maurice de Chateau]
-
-[https://github.com/eschabell Eric D. Schabell]
+[Maurice de Chateau](https://github.com/mauricedchateau)
+[Eric D. Schabell](https://github.com/eschabell)
