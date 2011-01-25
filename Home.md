@@ -1,4 +1,5 @@
-# Goal
+
+# Welcome to jBPM Migration Tool Project
 The goal of this project is to provide for existing users of jBPM some migration tooling to assist with moving to jBPM5. There will be a phases approach taken to this tooling project as follows:
  
 * provide for jPDL3 to BPMN2 ProcessDefinitionMigration (XML)
