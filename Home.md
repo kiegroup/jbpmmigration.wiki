@@ -22,4 +22,5 @@ The project code can be found in the projects directory
 
 # Development team
 [Maurice de Chateau](https://github.com/mauricedchateau)
+
 [Eric D. Schabell](https://github.com/eschabell)
