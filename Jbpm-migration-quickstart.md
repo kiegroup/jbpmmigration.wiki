@@ -4,5 +4,5 @@ To get started you need to clone the github project into your Eclipse IDE. We wi
 * mvn clean install
 * mvn test
 
-After that it is time to make a handy run configuration that allows you to select and migrate your existing jPDL process definitions to BPMN2 compliant process definitions, see this post screenshots and instructions.
+After that it is time to make a handy run configuration that allows you to select and migrate your existing jPDL process definitions to BPMN2 compliant process definitions, see this [post with screenshots](http://www.schabell.org/2011/02/jbpm-migration-tool-project-quickstart.html).
 
