@@ -21,6 +21,9 @@ We are putting together a short [[jbpm migration quickstart]] document for getti
 
 # Development
 The project [code can be found at github.](https://github.com/eschabell/jbpmmigration).
+
+# Releases
+[[jbpmmigration v0.1]]
  
 
 # Development team
