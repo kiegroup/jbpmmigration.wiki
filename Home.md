@@ -23,9 +23,9 @@ We are putting together a short [[jbpm migration quickstart]] document for getti
 The project [code can be found at github.](https://github.com/eschabell/jbpmmigration).
 
 # Releases
-[[jbpmmigration v0.1]] 24 Jan 2011
+[[jbpmmigration v0.1]] (24 Jan 2011)
 
-[[jbpmmigration v0.2]] 05 Feb 2011
+[[jbpmmigration v0.2]] (05 Feb 2011)
 
 # Development team
 [Maurice de Chateau](https://github.com/mauricedchateau)
