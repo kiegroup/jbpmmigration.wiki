@@ -1,4 +1,4 @@
-# Release notes
+# Release notes jbpmmigration v0.1
 
 * able to validate incoming jPDL 3.2 against xsd
 * able to validate outgoing BPMN2 against xsd
