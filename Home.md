@@ -27,6 +27,8 @@ The project [code can be found at github.](https://github.com/eschabell/jbpmmigr
 
 [[jbpmmigration v0.2]] (05 Feb 2011)
 
+[[jbpmmigration v0.3]] (14 Feb 2011)
+
 # Development team
 [Maurice de Chateau](https://github.com/mauricedchateau)
 
