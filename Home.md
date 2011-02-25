@@ -15,6 +15,9 @@ The goal of this project is to provide for existing users of jBPM some migration
   * same as initial tooling, just extended for jBPM4
  
 All of this projects development work will be based on provided use cases. If you have use cases that we are unable to correctly process please feel free to submit!
+
+# Migration poll
+[When migrating jBPM projects, what is your most important feature for support tooling?](http://community.jboss.org/polls/1064)
  
 # How to setup jBPM migration tool
 We are putting together a short [[jbpm migration quickstart]] document for getting this tooling running on your machine, let us know what you think.
