@@ -23,6 +23,8 @@ We are putting together a short [[jbpm migration quickstart]] document for getti
 The project [code can be found at github.](https://github.com/eschabell/jbpmmigration).
 
 # Releases
+[[jbpmmigration v0.8]] (30 May 2011)
+
 [[jbpmmigration v0.7]] (22 Apr 2011)
 
 [[jbpmmigration v0.6]] (15 Apr 2011)
