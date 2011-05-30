@@ -1,4 +1,4 @@
-# Release notes jbpmmigration v0.7
+# Release notes jbpmmigration v0.8
 
 Most work was done to get ready for JUDCon 2011 and JBoss World 2011 conference demo / discussions.
 
