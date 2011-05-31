@@ -22,7 +22,7 @@ The output should be something like this:
 
 Arguments are filled as follows:
 
-* jpdlProcessDefinitionFileName: any jBPM v3.2 process definition file.
+* jpdlProcessDefinitionFileName: any jBPM v3.2 process definition, for example you can use a test file found in the project, src/test/resources/jpdl3/singleNode/processdefinition.xml
 * xsltFileName: the XSLT conversion tool can be found at src/main/resources/jpdl3-bpmn2.xsl
 * outputFileName: anything you want it to be, such as 'convertedProcess.bpmn2'
 
