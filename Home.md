@@ -16,7 +16,7 @@ The goal of this project is to provide for existing users of jBPM some migration
  
 All of this projects development work will be based on provided use cases. If you have use cases that we are unable to correctly process please feel free to submit!
 
-# How to setup jBPM migration tool
+# How to setup and make use of the jBPM Migration tool project
 We are putting together a short [[jbpm migration quickstart]] document for getting this tooling running on your machine, let us know what you think.
 
 # Development
