@@ -20,7 +20,7 @@ All of this projects development work will be based on provided use cases. If yo
 We have put together a short [[jbpm migration quickstart]] document to help you get up and running with the jBPM Migration tooling, let us know what you think.
 
 # Raise an issue, bug or feature request?
-You can help us by [raising your issues.](https://github.com/eschabell/jbpmmigration/issues/new)
+[Get our attention here.](https://github.com/eschabell/jbpmmigration/issues/new)
 
 # Development
 The project [code can be found at github.](https://github.com/eschabell/jbpmmigration).
