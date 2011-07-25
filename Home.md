@@ -16,6 +16,8 @@ The goal of this project is to provide for existing users of jBPM some migration
  
 All of this projects development work will be based on provided use cases. If you have use cases that we are unable to correctly process please feel free to submit!
 
+Here you will find the jBPM migration tool [[progress and status]].
+
 # jBPM Migration guidance
 A series of articles can be found here that will provide you with practical guidance when preparing to migrate your existing processes based on jPDL to BPMN2:
 
