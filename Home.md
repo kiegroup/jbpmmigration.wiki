@@ -21,6 +21,8 @@ A series of articles can be found here that will provide you with practical guid
 
 * [Hints and tips part 1](http://www.schabell.org/2011/06/jbpm-migrations-hints-and-tips-part-1.html)
 
+* [Hints and tips part 2](http://www.schabell.org/2011/06/jbpm-migrations-hints-and-tips-for.html)
+
 # How to setup & use the jBPM Migration tool
 We have put together a short [[jbpm migration quickstart]] document to help you get up and running with the jBPM Migration tooling, let us know what you think.
 
