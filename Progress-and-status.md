@@ -8,7 +8,7 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * **name**
 * **description**
 * swimlane
-* _start-state_
+* _start-state_ (50%)
 * _node_
 * _task-node_
 * super-state
@@ -29,10 +29,10 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 
 ## Start-state
 * **name**
-* **description**
+* description
 * task
-* **transistion**
-* _event_
+* **transition**
+* **event**
 * exception-handler
 
 ## Node
