@@ -36,24 +36,114 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * exception-handler
 
 ## Node
+* **name**
+* description
+* async
+* action
+* script
+* create-timer
+* cancel-timer
+* mail 
+* event
+* exception-handler
+* timer
+* transition
 
 ## Task-node
+* **name**
+* create-tasks
+* end-tasks
+* signal
+* async
+* task
+* description
+* event
+* exception-handler
+* timer
+* **transition**
 
 ## Super-state
+* name
+* description
+* async
+* event
+* exception-handler
+* timer
+* transition
 
 ## Process-state
+* **name**
+* binding
+* async
+* sub-process
+* variable
+* description
+* event
+* exception-handler
+* timer
+* **transition**
 
 ## Fork
+* **name**
+* async
+* script
+* description
+* event 
+* exception-handler
+* timer
+* **transition**
 
 ## Join
+* name
+* async
+* description
+* event
+* exception-handler
+* timer
+* **transition**
 
 ## Decision
+* **name**
+* expression
+* async
+* description
+* _handler_
+* event
+* exception-handler
+* **transition**
 
 ## End-state
+* **name**
+* end-complete-process
+* description
+* event
+* exception-handler
 
 ## Mail-node
+* name
+* async
+* template
+* actors
+* to
+* subject
+* text
+* description
+* event
+* exception-handler
+* timer
+* transition
 
 ## Task
- 
-
-
+* name
+* blocking
+* signalling
+* description
+* duedate
+* swimlane
+* priority
+* notify
+* assignment
+* controller
+* event
+* timer
+* reminder 
