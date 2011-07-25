@@ -4,13 +4,13 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * _Italics_ indicate in-progress, if possible with percentage to completion listed behind
 * Normal texts is TODO.
 
-## Process-defintion (25%)
+## Process-definition (30%)
 * **name**
 * **description**
 * swimlane
-* _start-state_ (50%)
+* _start-state_ (67%)
 * _node_ (42%)
-* _task-node_ (36%)
+* _task-node_ (45%)
 * super-state
 * _process-state_ (45%)
 * _fork_ (25%)
@@ -27,9 +27,9 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * exception-handler
 * _task_ (15%)
 
-## Start-state (50%)
+## Start-state (67%)
 * **name**
-* description
+* **description**
 * task
 * **transition**
 * **event**
@@ -49,14 +49,14 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * timer
 * **transition**
 
-## Task-node (36%)
+## Task-node (45%)
 * **name**
 * create-tasks
 * end-tasks
 * signal
 * async
 * **task**
-* description
+* **description**
 * **event**
 * exception-handler
 * timer
