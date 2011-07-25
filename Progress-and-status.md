@@ -10,11 +10,11 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * swimlane
 * _start-state_ (50%)
 * _node_ (33%)
-* _task-node_
+* _task-node_ (36%)
 * super-state
-* _process-state_
-* _fork_
-* _join_
+* _process-state_ (45%)
+* _fork_ (25%)
+* _join_ (29%)
 * _decision_
 * _end-state_
 * mail-node
@@ -49,15 +49,15 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * timer
 * **transition**
 
-## Task-node
+## Task-node (36%)
 * **name**
 * create-tasks
 * end-tasks
 * signal
 * async
-* task
+* **task**
 * description
-* event
+* **event**
 * exception-handler
 * timer
 * **transition**
@@ -71,19 +71,19 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * timer
 * transition
 
-## Process-state
+## Process-state (45%)
 * **name**
 * binding
 * async
-* sub-process
-* variable
+* **sub-process**
+* _variable_ (50%)
 * description
-* event
+* **event**
 * exception-handler
 * timer
 * **transition**
 
-## Fork
+## Fork (25%)
 * **name**
 * async
 * script
@@ -93,8 +93,8 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * timer
 * **transition**
 
-## Join
-* name
+## Join (29%)
+* **name**
 * async
 * description
 * event
