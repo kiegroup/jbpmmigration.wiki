@@ -27,7 +27,7 @@ Here you will find an overview of the jPDL 3.2 supported elements and our progre
 * exception-handler
 * _task_
 
-## Start-state
+## Start-state (50%)
 * **name**
 * description
 * task
