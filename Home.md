@@ -35,6 +35,8 @@ We have put together a short [[jbpm migration quickstart]] document to help you 
 The project [code can be found at github.](https://github.com/eschabell/jbpmmigration).
 
 # Releases
+[[jbpmmigration v0.9]] (04 Sep 2011)
+
 [[jbpmmigration v0.8]] (30 May 2011)
 
 [[jbpmmigration v0.7]] (22 Apr 2011)
