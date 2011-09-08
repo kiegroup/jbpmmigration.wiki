@@ -29,10 +29,10 @@ A series of articles can be found here that will provide you with practical guid
 We have put together a short [[jbpm migration quickstart]] document to help you get up and running with the jBPM Migration tooling, let us know what you think.
 
 # Raise an issue, bug or feature request?
-[Get our attention here.](https://github.com/eschabell/jbpmmigration/issues/new)
+[Get our attention here.](https://github.com/droolsjbpm/jbpmmigration/issues/new)
 
 # Development
-The project [code can be found at github.](https://github.com/eschabell/jbpmmigration).
+The project [code can be found at github.](https://github.com/droolsjbpm/jbpmmigration).
 
 # Releases
 [[jbpmmigration v0.9]] (04 Sep 2011)
