@@ -1,4 +1,4 @@
-# Release notes jbpmmigration v0.11
+# Release notes jbpmmigration v0.12
 
 * Fixed JBPM-3694.
 
